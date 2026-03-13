@@ -1,0 +1,183 @@
+body{
+margin:0;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:black;
+color:white;
+z-index:10;
+}
+
+.navbar a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px;
+background:linear-gradient(#000,#444);
+color:white;
+}
+
+.hero img{
+width:300px;
+margin:20px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:white;
+cursor:pointer;
+}
+
+
+/* IMAGE SECTION */
+
+.image-section{
+display:flex;
+align-items:center;
+justify-content:center;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.image-section img{
+width:250px;
+margin:20px;
+}
+
+
+/* PARALLAX */
+
+.parallax{
+height:300px;
+background:url(iphone5.png);
+background-size:cover;
+background-attachment:fixed;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+}
+
+
+/* FEATURE */
+
+.feature{
+display:flex;
+align-items:center;
+justify-content:center;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.feature img{
+width:250px;
+margin:20px;
+}
+
+.reverse{
+flex-direction:row-reverse;
+}
+
+
+/* GALLERY */
+
+.gallery{
+text-align:center;
+padding:40px;
+background:#eee;
+}
+
+.gallery-box img{
+width:150px;
+margin:10px;
+transition:0.3s;
+}
+
+.gallery-box img:hover{
+transform:scale(1.2);
+}
+
+
+/* SPECS */
+
+.specs{
+padding:40px;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+}
+
+td{
+border:1px solid black;
+padding:10px;
+}
+
+
+/* DETAILS */
+
+details{
+text-align:center;
+padding:40px;
+background:#f2f2f2;
+}
+
+
+/* BUY */
+
+.buy{
+text-align:center;
+padding:40px;
+background:black;
+color:white;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.feature{
+flex-direction:column;
+}
+
+.reverse{
+flex-direction:column;
+}
+
+.image-section{
+flex-direction:column;
+}
+
+}
